@@ -1,0 +1,11 @@
+D:\Backend In .net\learningFinal\learningFinal.Domain\bin\Debug\net9.0\learningFinal.Domain.deps.json
+D:\Backend In .net\learningFinal\learningFinal.Domain\bin\Debug\net9.0\learningFinal.Domain.dll
+D:\Backend In .net\learningFinal\learningFinal.Domain\bin\Debug\net9.0\learningFinal.Domain.pdb
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\learningFinal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\learningFinal.Domain.AssemblyInfoInputs.cache
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\learningFinal.Domain.AssemblyInfo.cs
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\learningFinal.Domain.csproj.CoreCompileInputs.cache
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\learningFinal.Domain.dll
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\refint\learningFinal.Domain.dll
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\learningFinal.Domain.pdb
+D:\Backend In .net\learningFinal\learningFinal.Domain\obj\Debug\net9.0\ref\learningFinal.Domain.dll

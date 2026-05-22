@@ -1,0 +1,6 @@
+@learningFinal_HostAddress = http://localhost:5008
+
+GET {{learningFinal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
