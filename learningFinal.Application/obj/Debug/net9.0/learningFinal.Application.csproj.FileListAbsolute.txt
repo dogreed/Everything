@@ -13,3 +13,4 @@ D:\Backend In .net\learningFinal\learningFinal.Application\obj\Debug\net9.0\lear
 D:\Backend In .net\learningFinal\learningFinal.Application\obj\Debug\net9.0\refint\learningFinal.Application.dll
 D:\Backend In .net\learningFinal\learningFinal.Application\obj\Debug\net9.0\learningFinal.Application.pdb
 D:\Backend In .net\learningFinal\learningFinal.Application\obj\Debug\net9.0\ref\learningFinal.Application.dll
+D:\Backend In .net\learningFinal\learningFinal.Application\obj\Debug\net9.0\learningFinal.Application.sourcelink.json

@@ -1,6 +1,8 @@
-﻿using learningFinal.Application.IRepository;
+﻿using learningFinal.Application.Extension;
+using learningFinal.Application.IRepository;
 using learningFinal.Application.IUnit;
 using learningFinal.Application.Wolverine.Command;
+using learningFinal.Application.Wolverine.Query;
 using learningFinal.Domain.Model;
 
 namespace learningFinal.Application.Wolverine.Handler
@@ -33,6 +35,16 @@ namespace learningFinal.Application.Wolverine.Handler
 			await _repo.Add(product, ct);
 			await _unitofWork.SaveChangesAsync(ct);
 			return true;
+		}
+
+		public async Task<List<Product>> Handle(getProduct message, CancellationToken ct)
+		{
+			var products = await _repo.Get(ct);
+			foreach (var product in products)
+			{
+				product.Price = product.ApplyDiscount();
+			}
+			return products;
 		}
 	}
 }

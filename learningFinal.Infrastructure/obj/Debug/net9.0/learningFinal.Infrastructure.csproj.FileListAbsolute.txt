@@ -17,3 +17,4 @@ D:\Backend In .net\learningFinal\learningFinal.Infrastructure\obj\Debug\net9.0\r
 D:\Backend In .net\learningFinal\learningFinal.Infrastructure\obj\Debug\net9.0\learningFinal.Infrastructure.pdb
 D:\Backend In .net\learningFinal\learningFinal.Infrastructure\obj\Debug\net9.0\learningFinal.Infrastructure.genruntimeconfig.cache
 D:\Backend In .net\learningFinal\learningFinal.Infrastructure\obj\Debug\net9.0\ref\learningFinal.Infrastructure.dll
+D:\Backend In .net\learningFinal\learningFinal.Infrastructure\obj\Debug\net9.0\learningFinal.Infrastructure.sourcelink.json
